@@ -2,12 +2,15 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-20-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-21-orange.svg)]()
+
 
 > Free photos, icons, fonts & illustrations for makers. Curated, simple, and free to use - one line per entry.
 
+
 ## Why This List
 Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. Entries almost never change, so upkeep is near zero.
+
 
 ## Contents
 - [Photos](#photos)
@@ -18,6 +21,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 - [Contributing](#contributing)
 - [License](#license)
 
+
 ## Photos
 | Resource | What it does |
 | --- | --- |
@@ -27,6 +31,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [StockSnap](https://stocksnap.io/) | Free CC0 stock photos |
 | [Openverse](https://openverse.org/) | Search free images, audio and more |
 
+
 ## Icons
 | Resource | What it does |
 | --- | --- |
@@ -34,6 +39,8 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Tabler Icons](https://tabler.io/icons) | 6,000+ free MIT SVG icons |
 | [Heroicons](https://heroicons.com/) | Clean Tailwind SVG icons, free |
 | [Phosphor Icons](https://phosphoricons.com/) | Flexible icons in six weights |
+| [Generative Icons](https://generativeicons.com) | Free MIT-licensed library of 1,161 animated UI icons |
+
 
 ## Illustrations
 | Resource | What it does |
@@ -43,6 +50,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Open Peeps](https://openpeeps.com/) | Hand-drawn people illustrations, CC0 |
 | [DrawKit](https://drawkit.com/) | Hand-drawn 2D and 3D illustrations |
 
+
 ## Fonts
 | Resource | What it does |
 | --- | --- |
@@ -51,6 +59,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Font Squirrel](https://www.fontsquirrel.com/) | Commercial-use free fonts, hand-vetted |
 | [DaFont](https://www.dafont.com/) | Free decorative and display fonts |
 
+
 ## Colours and Mockups
 | Resource | What it does |
 | --- | --- |
@@ -58,8 +67,11 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Adobe Color](https://color.adobe.com/) | Colour wheel, harmony rules, free |
 | [Smartmockups](https://smartmockups.com/) | Product mockups in your browser |
 
+
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the resource must be free to use, with a clear free licence. One entry per resource.
 
+
 ## License
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)- public domain. Use freely, no attribution required.
+
