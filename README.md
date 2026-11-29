@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-21-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-22-orange.svg)]()
 
 
 > Free photos, icons, fonts & illustrations for makers. Curated, simple, and free to use - one line per entry.
@@ -58,6 +58,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Fontshare](https://www.fontshare.com/) | Quality free fonts for commercial use |
 | [Font Squirrel](https://www.fontsquirrel.com/) | Commercial-use free fonts, hand-vetted |
 | [DaFont](https://www.dafont.com/) | Free decorative and display fonts |
+| [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) | Monospaced terminal font designed for legibility for visually impaired readers - free download under CC BY 4.0 |
 
 
 ## Colours and Mockups
