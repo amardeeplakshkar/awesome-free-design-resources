@@ -40,7 +40,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Heroicons](https://heroicons.com/) | Clean Tailwind SVG icons, free |
 | [Phosphor Icons](https://phosphoricons.com/) | Flexible icons in six weights |
 | [Generative Icons](https://generativeicons.com) | Free MIT-licensed library of 1,161 animated UI icons |
-| [Iconfold](https://iconfolk.com/icons/fitness/) | 9,300+ hand-drawn line icons in 22 categories, free for personal and commercial use without credit, downloadable as SVG or PNG |
+| [Iconfolk](https://iconfolk.com/icons/fitness/) | 9,300+ hand-drawn line icons in 22 categories, free for personal and commercial use without credit, downloadable as SVG or PNG |
 
 
 ## Illustrations
