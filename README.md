@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-22-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-23-orange.svg)]()
 
 
 > Free photos, icons, fonts & illustrations for makers. Curated, simple, and free to use - one line per entry.
@@ -40,6 +40,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Heroicons](https://heroicons.com/) | Clean Tailwind SVG icons, free |
 | [Phosphor Icons](https://phosphoricons.com/) | Flexible icons in six weights |
 | [Generative Icons](https://generativeicons.com) | Free MIT-licensed library of 1,161 animated UI icons |
+| [Iconfold](https://iconfolk.com/icons/fitness/) | 9,300+ hand-drawn line icons in 22 categories, free for personal and commercial use without credit, downloadable as SVG or PNG |
 
 
 ## Illustrations
