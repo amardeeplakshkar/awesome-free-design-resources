@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-25-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-27-orange.svg)]()
 
 
 > Free photos, icons, fonts & illustrations for makers. Curated, simple, and free to use - one line per entry.
@@ -42,6 +42,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Generative Icons](https://generativeicons.com) | Free MIT-licensed library of 1,161 animated UI icons |
 | [Iconfolk](https://iconfolk.com/icons/fitness/) | 9,300+ hand-drawn line icons in 22 categories, free for personal and commercial use without credit, downloadable as SVG or PNG |
 | [Icondusk](https://icondusk.com) | 5,000+ free SVG and PNG icons for commercial use, no attribution and no sign-up |
+| [Wonder Icons](https://wonder.design/icons) | 328 free MIT icons, each drawn for 16, 20 and 24px |
 
 
 ## Illustrations
@@ -62,6 +63,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [DaFont](https://www.dafont.com/) | Free decorative and display fonts |
 | [Siglo](https://albertzedrick.gumroad.com/l/siglo) | Free neo-grotesque font family with 9 weights, OFL licensed |
 | [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) | Monospaced terminal font designed for legibility for visually impaired readers - free download under CC BY 4.0 |
+| [Open Mono](https://openmono.com) | Free open-source monospace font, 90 styles with code ligatures |
 
 
 ## Colours and Mockups
