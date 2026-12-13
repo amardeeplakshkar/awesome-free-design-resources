@@ -44,6 +44,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Icondusk](https://icondusk.com) | 5,000+ free SVG and PNG icons for commercial use, no attribution and no sign-up |
 | [Wonder Icons](https://wonder.design/icons) | 328 free MIT icons, each drawn for 16, 20 and 24px |
 | [Iconaut](https://github.com/iconaut-design/icons) | 1,809 free MIT icons in line, two-tone, duotone and fill at native 16, 20 and 24px, for React, Figma and SVG |
+| [DesignSttock](https://designsttock.com) | 250 free vector icon sheets, 100+ line icons each (EPS+JPG), commercial use, no attribution |
 
 
 ## Illustrations
