@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-31-orange.svg)]()
 
 
 > Free photos, icons, fonts & illustrations for makers. Curated, simple, and free to use - one line per entry.
@@ -45,7 +45,8 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Wonder Icons](https://wonder.design/icons) | 328 free MIT icons, each drawn for 16, 20 and 24px |
 | [Iconaut](https://github.com/iconaut-design/icons) | 1,809 free MIT icons in line, two-tone, duotone and fill at native 16, 20 and 24px, for React, Figma and SVG |
 | [DesignSttock](https://designsttock.com) | 250 free vector icon sheets, 100+ line icons each (EPS+JPG), commercial use, no attribution |
-
+| [Ibaldo Icons](https://icons.ibald.ooo) | 6,325 free MIT hand-drawn line icons with several drawings for many ideas, as SVG or code |
+| [with icons](https://withicons.com) | 1,200 free MIT icons in 34 animated styles, no sign-up and no credit needed |
 
 ## Illustrations
 | Resource | What it does |
