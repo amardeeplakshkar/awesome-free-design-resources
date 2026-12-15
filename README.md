@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-32-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-34-orange.svg)]()
 
 
 > Free photos, icons, fonts & illustrations for makers. Curated, simple, and free to use - one line per entry.
@@ -48,6 +48,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Ibaldo Icons](https://icons.ibald.ooo) | 6,325 free MIT hand-drawn line icons with several drawings for many ideas, as SVG or code |
 | [with icons](https://withicons.com) | 1,200 free MIT icons in 34 animated styles, no sign-up and no credit needed |
 | [fmicon](https://fmicon.dev) | 1,021 free icons in 9 styles with payment logos, MIT code and CC BY 4.0 artwork, no sign-up |
+| [So Many Icons](https://www.somanyicons.com/docs) | Search 504k+ free SVG icons in 375 packs with licence and source for each, no sign-up or API key |
 
 ## Illustrations
 | Resource | What it does |
@@ -76,6 +77,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Coolors](https://coolors.co/) | Generate palettes with one spacebar tap |
 | [Adobe Color](https://color.adobe.com/) | Colour wheel, harmony rules, free |
 | [Smartmockups](https://smartmockups.com/) | Product mockups in your browser |
+| [Mr.Mockup](https://mrmockup.com/free-mockups/) | Free PSD mockups for personal and commercial use, no attribution required |
 
 
 ## Contributing
