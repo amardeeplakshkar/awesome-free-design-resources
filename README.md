@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-34-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-36-orange.svg)]()
 
 
 > Free photos, icons, fonts & illustrations for makers. Curated, simple, and free to use - one line per entry.
@@ -69,6 +69,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Siglo](https://albertzedrick.gumroad.com/l/siglo) | Free neo-grotesque font family with 9 weights, OFL licensed |
 | [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) | Monospaced terminal font designed for legibility for visually impaired readers - free download under CC BY 4.0 |
 | [Open Mono](https://openmono.com) | Free open-source monospace font, 90 styles with code ligatures |
+| [FontBay](https://fontbay.net/) | 4,600+ free fonts with instant preview, OFL, MIT and Apache licences, no sign-up |
 
 
 ## Colours and Mockups
@@ -78,6 +79,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Adobe Color](https://color.adobe.com/) | Colour wheel, harmony rules, free |
 | [Smartmockups](https://smartmockups.com/) | Product mockups in your browser |
 | [Mr.Mockup](https://mrmockup.com/free-mockups/) | Free PSD mockups for personal and commercial use, no attribution required |
+| [GraphMake](https://graphmake.com/tools) | Free gradient generator for linear, radial and conic CSS gradients, copy CSS or Tailwind, no sign-up |
 
 
 ## Contributing
