@@ -74,6 +74,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) | Monospaced terminal font designed for legibility for visually impaired readers - free download under CC BY 4.0 |
 | [Open Mono](https://openmono.com) | Free open-source monospace font, 90 styles with code ligatures |
 | [FontBay](https://fontbay.net/) | 4,600+ free fonts with instant preview, OFL, MIT and Apache licences, no sign-up |
+| [Free Bubble Letters](https://freebubbleletters.org/) | Printable bubble letters, numbers 1-100, and Cricut/Silhouette layered SVG, PNG & PDF generator — no login, free |
 
 
 ## Colours and Mockups
