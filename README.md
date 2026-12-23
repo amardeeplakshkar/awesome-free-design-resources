@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-43-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-44-orange.svg)]()
 
 
-> Free design resources: 43 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
+> Free design resources: 44 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 43 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
+Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 44 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
 
 
 ## Contents
 - [Photos](#photos) - 6 free stock photo sites
-- [Icons](#icons) - 19 free icon libraries
+- [Icons](#icons) - 20 free icon libraries
 - [Illustrations](#illustrations) - 4 free illustration libraries
 - [Fonts](#fonts) - 9 free fonts
 - [Colours and Mockups](#colours-and-mockups) - 5 colour and mockup tools
@@ -56,6 +56,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [OpenIconLibrary](https://openiconlibrary.com) | Search 404,446+ free SVG icons in 387 open-source packs, recolour and download as SVG, PNG or WebP, no sign-up | |
 | [Icon Font Builder](https://iconfont.app/) | Free browser-based icon font builder, SVG and Figma to WOFF2, WOFF and TTF with CSS, no account and no uploads | |
 | [Glibiq](https://glibiq.com) | 3,441 free CC BY 4.0 SVG icons in one rounded stroke style, no account, with React, Figma and MCP support |
+| [OpenIconLibrary](https://openiconlibrary.com/) | Search 325,000+ free SVG icons in 363 open-source packs, recolour and download, free for commercial use |
 
 ## Illustrations
 | Resource | What it does |
@@ -109,4 +110,3 @@ See CONTRIBUTING.md. The short version: fork this repo, add your entry as one li
 
 ## License
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)- public domain. Use freely, no attribution required.
-
