@@ -2,18 +2,18 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-42-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-43-orange.svg)]()
 
 
-> Free design resources: 42 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
+> Free design resources: 43 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 42 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
+Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 43 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
 
 
 ## Contents
-- [Photos](#photos) - 5 free stock photo sites
+- [Photos](#photos) - 6 free stock photo sites
 - [Icons](#icons) - 19 free icon libraries
 - [Illustrations](#illustrations) - 4 free illustration libraries
 - [Fonts](#fonts) - 9 free fonts
