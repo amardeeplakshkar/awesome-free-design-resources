@@ -31,6 +31,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Pixabay](https://pixabay.com/) | Photos, illustrations, vectors, videos |
 | [StockSnap](https://stocksnap.io/) | Free CC0 stock photos |
 | [Openverse](https://openverse.org/) | Search free images, audio and more |
+| [PNGDEX](https://pngdex.com/) | Free transparent PNG images for personal and commercial use, no signup or download limits, plus browser image tools |
 
 
 ## Icons
