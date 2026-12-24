@@ -53,8 +53,8 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [So Many Icons](https://www.somanyicons.com/docs) | Search 504k+ free SVG icons in 375 packs with licence and source for each, no sign-up or API key |
 | [Saqr Icons](https://icons.saqrcorp.tech) | 2,055 free open-source outline icons as SVG files and a CSS icon font |
 | [Vadivam](https://vadivam.praveenjuge.com) | 2,070 free MIT pixel-perfect 24px outline icons for web, React Native, Flutter and more |
-| [OpenIconLibrary](https://openiconlibrary.com) | Search 404,446+ free SVG icons in 387 open-source packs, recolour and download as SVG, PNG or WebP, no sign-up | |
-| [Icon Font Builder](https://iconfont.app/) | Free browser-based icon font builder, SVG and Figma to WOFF2, WOFF and TTF with CSS, no account and no uploads | |
+| [OpenIconLibrary](https://openiconlibrary.com) | Search 404,446+ free SVG icons in 387 open-source packs, recolour and download as SVG, PNG or WebP, no sign-up |
+| [Icon Font Builder](https://iconfont.app/) | Free browser-based icon font builder, SVG and Figma to WOFF2, WOFF and TTF with CSS, no account and no uploads |
 | [Glibiq](https://glibiq.com) | 3,441 free CC BY 4.0 SVG icons in one rounded stroke style, no account, with React, Figma and MCP support |
 
 ## Illustrations
@@ -77,7 +77,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) | Monospaced terminal font designed for legibility for visually impaired readers - free download under CC BY 4.0 |
 | [Open Mono](https://openmono.com) | Free open-source monospace font, 90 styles with code ligatures |
 | [FontBay](https://fontbay.net/) | 4,600+ free fonts with instant preview, OFL, MIT and Apache licences, no sign-up |
-| [Free Bubble Letters](https://freebubbleletters.org/) | Printable bubble letters, numbers 1-100, and Cricut/Silhouette layered SVG, PNG & PDF generator — no login, free |
+| [Free Bubble Letters](https://freebubbleletters.org/) | Printable bubble letters, numbers 1-100, and Cricut/Silhouette layered SVG, PNG & PDF generator - no login, free |
 
 
 ## Colours and Mockups
