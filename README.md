@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-45-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-46-orange.svg)]()
 
 
-> Free design resources: 45 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
+> Free design resources: 46 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 45 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
+Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 46 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
 
 
 ## Contents
 - [Photos](#photos) - 6 free stock photo sites
-- [Icons](#icons) - 21 free icon libraries
+- [Icons](#icons) - 22 free icon libraries
 - [Illustrations](#illustrations) - 4 free illustration libraries
 - [Fonts](#fonts) - 9 free fonts
 - [Colours and Mockups](#colours-and-mockups) - 5 colour and mockup tools
@@ -58,6 +58,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Glibiq](https://glibiq.com) | 3,441 free CC BY 4.0 SVG icons in one rounded stroke style, no account, with React, Figma and MCP support |
 | [Flux Icons](https://www.fluxicons.site) | 3,700+ free MIT icons for shadcn/ui and React across 3 collections, copy as SVG or install as React components |
 | [Doodle Icons](https://doodle.oreoui.com/) | 203 free MIT hand-drawn animated SVG icons for personal and commercial use |
+| [NovaFonts](https://novafonts.com) | Free MIT SVG icons in 72 styles with animations and a sub-1KB CSS subset builder, no sign-up |
 
 ## Illustrations
 | Resource | What it does |
