@@ -2,20 +2,20 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-47-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-48-orange.svg)]()
 
 
-> Free design resources: 47 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
+> Free design resources: 48 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 47 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
+Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 48 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
 
 
 ## Contents
 - [Photos](#photos) - 6 free stock photo sites
 - [Icons](#icons) - 23 free icon libraries
-- [Illustrations](#illustrations) - 4 free illustration libraries
+- [Illustrations](#illustrations) - 5 free illustration libraries
 - [Fonts](#fonts) - 9 free fonts
 - [Colours and Mockups](#colours-and-mockups) - 5 colour and mockup tools
 - [Related Lists](#related-lists)
@@ -68,6 +68,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Humaaans](https://humaaans.com/) | Mix-and-match people illustrations, CC0 |
 | [Open Peeps](https://openpeeps.com/) | Hand-drawn people illustrations, CC0 |
 | [DrawKit](https://drawkit.com/) | Hand-drawn 2D and 3D illustrations |
+| [Pixel Grove](https://goemon-labs.github.io/pixel-grove/) | 40,000 animated pixel art sprites in pure JavaScript across 8,000 subjects and 5 styles, CC0, copy as JS, SVG, PNG, GIF or sprite sheet |
 
 
 ## Fonts
