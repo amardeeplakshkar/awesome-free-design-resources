@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-48-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-49-orange.svg)]()
 
 
-> Free design resources: 48 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
+> Free design resources: 49 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 48 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
+Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 49 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
 
 
 ## Contents
 - [Photos](#photos) - 6 free stock photo sites
-- [Icons](#icons) - 23 free icon libraries
+- [Icons](#icons) - 24 free icon libraries
 - [Illustrations](#illustrations) - 5 free illustration libraries
 - [Fonts](#fonts) - 9 free fonts
 - [Colours and Mockups](#colours-and-mockups) - 5 colour and mockup tools
@@ -60,6 +60,7 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [Doodle Icons](https://doodle.oreoui.com/) | 203 free MIT hand-drawn animated SVG icons for personal and commercial use |
 | [NovaFonts](https://novafonts.com) | Free MIT SVG icons in 72 styles with animations and a sub-1KB CSS subset builder, no sign-up |
 | [GlyphWall](https://glyphwall.pages.dev) | 3,072 free CC0 SVG icons in 5 styles with a duotone icon composer and a no-auth MCP server, no sign-up and no attribution needed |
+| [Pixel Icons](https://pixelicons.art) | 1,100 free pixel icons with a 16x16 editor to draw or remix your own, export as SVG or PNG, free with attribution, no account |
 
 ## Illustrations
 | Resource | What it does |
