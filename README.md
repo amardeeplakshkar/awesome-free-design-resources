@@ -97,16 +97,16 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 
 ## Related Lists
 
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
-- [Awesome AI Image Editing Tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing tools
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
-- [Awesome Free Hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - free hosting for side projects
-- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - free tools with no account
-- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - open-source alternatives to paid software
-- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - tools for a great GitHub profile
-- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - weekend project ideas
-- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - best browser extensions
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 75 free AI tools
+- [Awesome AI Image Editing Tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - 30 AI image editing tools
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 99 free developer tools
+- [Awesome Free Hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 42 free hosting services for side projects
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 210 free tools with no account
+- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 58 open-source alternatives to paid software
+- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 46 tools for a great GitHub profile
+- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 47 weekend project ideas
+- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 61 best browser extensions
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 63 best free LLM APIs
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the resource must be free to use, with a clear free licence. One entry per resource.
