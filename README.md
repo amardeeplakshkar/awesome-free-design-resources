@@ -2,19 +2,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-design-resources/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-49-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-51-orange.svg)]()
 
 
-> Free design resources: 49 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
+> Free design resources: 51 free photos, icons, fonts, illustrations, colours and mockups for designers, bloggers and indie hackers. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 49 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
+Designers, bloggers and indie hackers bookmark resource lists and share them in every "how I built my landing page" post. This list keeps it simple: 51 free design resources - photos, icons, illustrations, fonts, colours and mockups - each verified free to use before listing. Entries almost never change, so upkeep is near zero.
 
 
 ## Contents
 - [Photos](#photos) - 6 free stock photo sites
-- [Icons](#icons) - 24 free icon libraries
+- [Icons](#icons) - 26 free icon libraries
 - [Illustrations](#illustrations) - 5 free illustration libraries
 - [Fonts](#fonts) - 9 free fonts
 - [Colours and Mockups](#colours-and-mockups) - 5 colour and mockup tools
@@ -61,6 +61,8 @@ Designers, bloggers and indie hackers bookmark resource lists and share them in 
 | [NovaFonts](https://novafonts.com) | Free MIT SVG icons in 72 styles with animations and a sub-1KB CSS subset builder, no sign-up |
 | [GlyphWall](https://glyphwall.pages.dev) | 3,072 free CC0 SVG icons in 5 styles with a duotone icon composer and a no-auth MCP server, no sign-up and no attribution needed |
 | [Pixel Icons](https://pixelicons.art) | 1,100 free pixel icons with a 16x16 editor to draw or remix your own, export as SVG or PNG, free with attribution, no account |
+| [WayCurve Icons](https://icons.waycurve.com) | 700 free SVG icons in outline and filled styles with a free MCP server for AI tools, no account |
+| [Iconly](https://iconly-dev.vercel.app/icons) | 415 free original developer SVG icons across languages, web and UI, data and AI, platform and cloud, plus 72 shorthand aliases, 100% client-side |
 
 ## Illustrations
 | Resource | What it does |
